@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Profile README preview</title>
+<style>
+  body{margin:0;font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;background:#0d1117;color:#e6edf3}
+  body.light{background:#fff;color:#1f2328}
+  .bar{position:sticky;top:0;padding:10px 16px;background:#010409;border-bottom:1px solid #30363d;display:flex;gap:12px;align-items:center;z-index:2}
+  body.light .bar{background:#f6f8fa;border-color:#d0d7de}
+  button{font:inherit;padding:5px 12px;border-radius:6px;border:1px solid #30363d;background:#21262d;color:inherit;cursor:pointer}
+  body.light button{background:#fff;border-color:#d0d7de}
+  main{max-width:1012px;margin:24px auto;display:flex;gap:24px;padding:0 16px}
+  aside{width:260px;flex:none}
+  aside .av{width:260px;height:260px;border-radius:50%;background:#161b22 url(photo.jpg) 60% 40%/260% no-repeat;border:1px solid #30363d}
+  aside h1{font-size:24px;margin:16px 0 0}
+  aside p{color:#7d8590;margin:2px 0 16px;font-size:20px;font-weight:300}
+  .readme{flex:1;border:1px solid #30363d;border-radius:6px;padding:24px}
+  body.light .readme{border-color:#d0d7de}
+  .readme .path{font-size:12px;color:#7d8590;margin-bottom:16px}
+  .readme img{max-width:100%;display:block;margin:0 auto 16px}
+  .links{display:flex;justify-content:center;flex-wrap:wrap}
+  .links img{width:160px;margin:0 0 16px}
+</style>
+</head>
+<body>
+<div class="bar"><b>Preview</b><button id="t">Switch to light</button><span style="color:#7d8590;font-size:13px">Same SVGs GitHub will show. Real numbers from your public profile (snapshot of Dec 19); the Action refreshes them daily.</span></div>
+<main>
+  <aside><div class="av"></div><h1>Akash Kumar Maurya</h1><p>SkyUsesGit</p></aside>
+  <section class="readme"><div class="path">SkyUsesGit / README.md</div><div id="r"></div></section>
+</main>
+<script>
+  const cards=["hero","about","stack","stats","streak","projects","LINKS","push"];
+  const links=["instagram","github","linkedin","email"];
+  let theme="dark";
+  function draw(){
+    const r=document.getElementById("r"); r.innerHTML="";
+    for(const c of cards){
+      if(c==="LINKS"){const d=document.createElement("div");d.className="links";
+        for(const l of links){const i=new Image();i.src=`assets/link-${l}-${theme}.svg`;d.appendChild(i)} r.appendChild(d); continue}
+      const i=new Image(); i.src=`assets/${c}-${theme}.svg`; r.appendChild(i);
+    }
+    document.body.className=theme==="light"?"light":"";
+    document.getElementById("t").textContent=theme==="dark"?"Switch to light":"Switch to dark";
+  }
+  document.getElementById("t").onclick=()=>{theme=theme==="dark"?"light":"dark";draw()};
+  draw();
+</script>
+</body>
+</html>

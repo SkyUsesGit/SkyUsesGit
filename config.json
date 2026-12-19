@@ -1,0 +1,460 @@
+{
+  "username": "SkyUsesGit",
+  "display_name": "AKASH",
+  "tagline": "CS student | robotics | musician | painter / artist",
+  "location": "Pune / Nagpur, India",
+  "photo": "photo.jpg",
+  "photo_crop": [
+    466,
+    6,
+    1186,
+    866
+  ],
+  "about": [
+    {
+      "msg": "learning DSA, Git & GitHub and AI agents on Azure",
+      "when": "now",
+      "head": true
+    },
+    {
+      "msg": "pushed AWS practicals and challenges to GitHub",
+      "when": "Dec 2026"
+    },
+    {
+      "msg": "built my portfolio site for the Tinker subject",
+      "when": "2026"
+    },
+    {
+      "msg": "won 1st place at Euphony, Atharv Ranbhoomi, IIM Indore",
+      "when": "2026"
+    },
+    {
+      "msg": "started B.Tech Computer Science at SIT Nagpur",
+      "when": "2026"
+    },
+    {
+      "msg": "won RoboCup Junior Onstage, Western Region 2022-23",
+      "when": "Jan 2023"
+    },
+    {
+      "msg": "ranked AIR 72 of 14,000 at HPE CodeWars",
+      "when": "2023"
+    },
+    {
+      "msg": "init: learnt guitar and drums at Achievers Music Academy",
+      "when": "10 yrs ago"
+    }
+  ],
+  "stack": [
+    {
+      "name": "HTML",
+      "short": "H5",
+      "color": "#e34f26",
+      "fg": "#ffffff"
+    },
+    {
+      "name": "CSS",
+      "short": "C3",
+      "color": "#1572b6",
+      "fg": "#ffffff"
+    },
+    {
+      "name": "Python",
+      "short": "Py",
+      "color": "#3776ab",
+      "fg": "#ffd43b"
+    },
+    {
+      "name": "C",
+      "short": "C",
+      "color": "#a8b9cc",
+      "fg": "#00599c"
+    },
+    {
+      "name": "Arduino",
+      "short": "Ar",
+      "color": "#00979d",
+      "fg": "#ffffff"
+    },
+    {
+      "name": "Git",
+      "short": "Gt",
+      "color": "#f05032",
+      "fg": "#ffffff"
+    },
+    {
+      "name": "GitHub",
+      "short": "GH",
+      "color": "#6e7681",
+      "fg": "#ffffff"
+    },
+    {
+      "name": "Azure",
+      "short": "Az",
+      "color": "#0078d4",
+      "fg": "#ffffff"
+    },
+    {
+      "name": "LaTeX",
+      "short": "TX",
+      "color": "#008080",
+      "fg": "#ffffff"
+    }
+  ],
+  "projects_source": "auto",
+  "projects": [
+    {
+      "name": "Portfolio",
+      "desc": "This repo contains the portfolio value added project for the subject : tinker",
+      "lang": "CSS",
+      "tags": []
+    },
+    {
+      "name": "Tinker",
+      "desc": "This Repo contains the codes for the projects I made in the tinker subject of my first semester",
+      "lang": "HTML",
+      "tags": []
+    },
+    {
+      "name": "Amazon-Web-Services---Challenges-",
+      "desc": "",
+      "lang": "Python",
+      "tags": []
+    },
+    {
+      "name": "Academic-Writing-Skill-AWS-",
+      "desc": "Source Code files of all the AWS Practicals",
+      "lang": "TeX",
+      "tags": []
+    }
+  ],
+  "links": [
+    {
+      "type": "instagram",
+      "label": "Instagram",
+      "url": "https://instagram.com/offscalesky"
+    },
+    {
+      "type": "github",
+      "label": "GitHub",
+      "url": "https://github.com/SkyUsesGit"
+    },
+    {
+      "type": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/akash-maurya-336615419"
+    },
+    {
+      "type": "email",
+      "label": "Email",
+      "url": "mailto:mrelectronicsarduino@gmail.com"
+    }
+  ],
+  "photo_outline": [
+    [
+      [
+        500,
+        856
+      ],
+      [
+        500,
+        810
+      ],
+      [
+        524,
+        800
+      ],
+      [
+        524,
+        644
+      ],
+      [
+        556,
+        636
+      ],
+      [
+        570,
+        564
+      ],
+      [
+        524,
+        470
+      ],
+      [
+        476,
+        360
+      ],
+      [
+        524,
+        344
+      ],
+      [
+        530,
+        290
+      ],
+      [
+        564,
+        266
+      ],
+      [
+        600,
+        284
+      ],
+      [
+        606,
+        340
+      ],
+      [
+        660,
+        336
+      ],
+      [
+        636,
+        400
+      ],
+      [
+        600,
+        480
+      ],
+      [
+        610,
+        564
+      ],
+      [
+        624,
+        636
+      ],
+      [
+        710,
+        640
+      ],
+      [
+        710,
+        800
+      ],
+      [
+        730,
+        810
+      ],
+      [
+        730,
+        856
+      ]
+    ],
+    [
+      [
+        676,
+        790
+      ],
+      [
+        676,
+        596
+      ],
+      [
+        724,
+        592
+      ],
+      [
+        732,
+        524
+      ],
+      [
+        700,
+        460
+      ],
+      [
+        656,
+        336
+      ],
+      [
+        680,
+        324
+      ],
+      [
+        680,
+        284
+      ],
+      [
+        710,
+        260
+      ],
+      [
+        744,
+        276
+      ],
+      [
+        750,
+        330
+      ],
+      [
+        800,
+        324
+      ],
+      [
+        780,
+        400
+      ],
+      [
+        756,
+        524
+      ],
+      [
+        770,
+        592
+      ],
+      [
+        860,
+        592
+      ],
+      [
+        860,
+        790
+      ]
+    ],
+    [
+      [
+        824,
+        750
+      ],
+      [
+        824,
+        570
+      ],
+      [
+        876,
+        566
+      ],
+      [
+        884,
+        500
+      ],
+      [
+        850,
+        430
+      ],
+      [
+        800,
+        316
+      ],
+      [
+        830,
+        304
+      ],
+      [
+        836,
+        264
+      ],
+      [
+        864,
+        248
+      ],
+      [
+        896,
+        264
+      ],
+      [
+        900,
+        304
+      ],
+      [
+        950,
+        310
+      ],
+      [
+        924,
+        420
+      ],
+      [
+        904,
+        500
+      ],
+      [
+        916,
+        566
+      ],
+      [
+        1000,
+        566
+      ],
+      [
+        1000,
+        750
+      ]
+    ],
+    [
+      [
+        980,
+        710
+      ],
+      [
+        980,
+        536
+      ],
+      [
+        940,
+        524
+      ],
+      [
+        904,
+        340
+      ],
+      [
+        890,
+        206
+      ],
+      [
+        920,
+        190
+      ],
+      [
+        926,
+        110
+      ],
+      [
+        956,
+        80
+      ],
+      [
+        964,
+        30
+      ],
+      [
+        996,
+        16
+      ],
+      [
+        1026,
+        36
+      ],
+      [
+        1024,
+        84
+      ],
+      [
+        1064,
+        100
+      ],
+      [
+        1080,
+        184
+      ],
+      [
+        1076,
+        360
+      ],
+      [
+        1064,
+        516
+      ],
+      [
+        1170,
+        540
+      ],
+      [
+        1176,
+        710
+      ]
+    ]
+  ],
+  "photo_grid": 56
+}
