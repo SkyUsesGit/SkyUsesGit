@@ -2,7 +2,7 @@ name: Rebuild profile squares
 
 on:
   schedule:
-    - cron: "17 0 * * *"   # every day, 05:47 IST
+    - cron: "30 15 * * *"  # every day, 21:00 IST (after the ~20:00 daily C-Programs- push)
   workflow_dispatch:
   push:
     branches: [main]

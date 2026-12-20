@@ -17,6 +17,10 @@
       "head": true
     },
     {
+      "msg": "pushing one C program a day to C-Programs-",
+      "when": "daily"
+    },
+    {
       "msg": "pushed AWS practicals and challenges to GitHub",
       "when": "Dec 2026"
     },
